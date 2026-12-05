@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="132" viewBox="0 0 495 132" role="img" aria-label="pantry-chef: 영수증에서 냉장고, 요리까지">
+  <style>
+    .t { font: 600 17px 'Segoe UI', -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; fill: #e5484d; }
+    .d { font: 400 13px 'Segoe UI', -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; fill: #c9ccd6; }
+    .m { font: 400 12px 'Segoe UI', -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; fill: #8b90a0; }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="131" rx="10" fill="#0f1117" stroke="#2a2d38"/>
+  <g transform="translate(22 22)">
+    <rect width="19" height="19" rx="4" fill="none" stroke="#e5484d" stroke-width="2"/>
+    <path d="M4 7 H15 M4 11 H12 M4 15 H9" stroke="#e5484d" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="30" y="15" class="t">pantry-chef</text>
+    <text x="134" y="15" class="m">· 영수증 → 냉장고 → 요리</text>
+  </g>
+  <text x="22" y="66" class="d">영수증 사진을 비전 LLM이 읽어 냉장고에 넣고, 가진 재료로 만들 요리와</text>
+  <text x="22" y="86" class="d">사야 할 재료를 알려 주는 두 사람용 식재료 관리 앱</text>
+  <g transform="translate(22 108)">
+    <circle cx="6" cy="0" r="6" fill="#b07219"/><text x="18" y="4" class="m">Java</text>
+    <circle cx="74" cy="0" r="6" fill="#3178c6"/><text x="86" y="4" class="m">TypeScript</text>
+    <text x="178" y="4" class="m">DB 작업 큐 · SKIP LOCKED · Ollama vision</text>
+  </g>
+</svg>

@@ -33,13 +33,16 @@ public class Westco2 {
 
 <br/><br/>
 
-### 🔭 Now building
+### 🔭 Projects
 
 <a href="https://github.com/westco2/ott-curator">
   <img src="assets/ott-curator-card.svg" width="495" alt="ott-curator · 오늘 뭐 볼까?"/>
 </a>
+<a href="https://github.com/westco2/pantry-chef">
+  <img src="assets/pantry-chef-card.svg" width="495" alt="pantry-chef · 영수증 → 냉장고 → 요리"/>
+</a>
 
-<sub>Spring Batch 새벽 파이프라인 · 로컬 LLM 리뷰 분석 · 임베딩 추천 · 계절 큐레이션</sub>
+<sub>둘 다 맥미니 한 대 위의 로컬 LLM으로 돌아갑니다 · API 비용 0원</sub>
 
 <br/><br/>
 
