@@ -1,49 +1,58 @@
-### 안녕하세요, westco2입니다
+<div align="center">
 
-Java · Spring으로 백엔드를 만들고, **로컬 LLM**을 붙여 집에서 매일 쓰는 서비스를 직접 운영합니다.
-데이터를 모으고 다듬는 배치부터 화면, 배포 · 모니터링까지 한 사람이 끝까지 만드는 걸 좋아합니다.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f1117,55:2a1a22,100:e5484d&text=westco2&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Backend%20%C2%B7%20Local%20LLM%20%C2%B7%20Things%20I%20use%20every%20day&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="westco2"/>
 
-<p>
-  <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/Spring_Batch-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Batch">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
-  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=500&size=19&duration=3200&pause=900&color=E5484D&center=true&vCenter=true&width=560&lines=%EC%A7%91%EC%97%90%EC%84%9C+%EB%A7%A4%EC%9D%BC+%EC%93%B0%EB%8A%94+%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4;%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC+%EB%AA%A8%EC%9C%BC%EA%B3%A0%2C+%EB%8B%A4%EB%93%AC%EA%B3%A0%2C+%EC%9D%B4%ED%95%B4%ED%95%A9%EB%8B%88%EB%8B%A4;%EB%A7%A5%EB%AF%B8%EB%8B%88+%ED%95%9C+%EB%8C%80+%2B+%EB%A1%9C%EC%BB%AC+LLM+%3D+%EB%82%B4+%EC%84%9C%EB%B2%84" alt="typing"/>
 
----
+</div>
 
-### 대표 프로젝트
+<br/>
 
-#### [오늘 뭐 볼까?](https://github.com/westco2/ott-curator) · OTT 작품 통합 · 리뷰 AI 분석 · 취향 추천
+```java
+public class Westco2 {
+    String role     = "Backend Developer";
+    String[] loves  = { "배치 파이프라인", "추천", "로컬 LLM", "작게 끝까지 만들기" };
+    String server   = "Mac mini · launchd · Tailscale";
+    String now      = "오늘 뭐 볼까? — OTT 3.5만 편을 모아 리뷰를 읽고 골라 주는 사이트";
+}
+```
 
-<a href="https://github.com/westco2/ott-curator"><img src="https://raw.githubusercontent.com/westco2/ott-curator/main/docs/screenshots/home.png" width="720" alt="오늘 뭐 볼까? 홈 화면"></a>
+<br/>
 
-국내 OTT 8곳의 작품 **3.5만 편**을 한 곳에서 찾고, 사용자 리뷰 **1.7만 개**를 로컬 LLM으로 분석한 여론과 내 좋아요로 "오늘 볼 작품"을 골라 주는 사이트.
-맥미니 한 대에서 수집 배치 · API · LLM · DB를 모두 돌리고, 가족이 휴대폰 앱(PWA)처럼 매일 씁니다.
+<div align="center">
 
-- **서버 두 개, DB로만 대화**: 늘 켜진 웹 서버(api)와 새벽에만 켜졌다 꺼지는 작업 서버(batch)를 Gradle 멀티모듈로 분리. 잡 요청 큐 · Postgres NOTIFY로 연결
-- **API 비용 없는 리뷰 분석**: 로컬 Gemma가 묶어서 분류하고, 확신이 낮은 리뷰만 다른 계열 모델(Qwen)이 재판정
-- **믿을 수 있는 평점**: 투표 수 보정(Bayesian) + 백분위로 "드라마 중 상위 12%"
-- **추천 이유가 보이는 추천**: 임베딩(pgvector) 근접 + 취향 · 품질 · 신선도 점수, MMR로 다양하게
-- **LLM 태깅 · 계절 큐레이션**: 정해진 태그 사전 안에서만 고르게 해 한국 작품의 빈 태그를 채우고, 크리스마스 · 명절 · 수능 같은 시기별 줄을 자동으로
-- **테스트 · 운영**: Testcontainers(실제 Postgres) 백엔드 테스트 120개, Playwright e2e(PC · 모바일), GitHub Actions, launchd 상시 운영 · 텔레그램 알림
+### 🛠 Tech
 
-`Java 21` `Spring Boot 4` `Spring Batch 6` `PostgreSQL 17 + pgvector` `React 19` `Ollama` `Claude API`
+<img src="https://skillicons.dev/icons?i=java,spring,gradle,postgres,mysql&theme=dark" alt="backend"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=react,ts,vite,html,css&theme=dark" alt="frontend"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=docker,githubactions,apple,linux,git&theme=dark" alt="ops"/>
 
----
+<sub>AI &nbsp;·&nbsp; Ollama (Gemma · Qwen · bge-m3) &nbsp;·&nbsp; Claude API &nbsp;·&nbsp; pgvector</sub>
 
-### 이전 프로젝트 (학원 팀 프로젝트, 2024)
+<br/><br/>
 
-| 프로젝트 | 내용 | 맡은 일 | 기술 |
-|---|---|---|---|
-| [Groups](https://github.com/westco2/Groups) | 코딩 학습 관리 솔루션: 학습 그룹 · 숙제(코딩 테스트) · 질문 게시판 · 결제 | 조장 · 그룹 / 숙제 / 마이페이지 · 통합 · AWS 배포 | Spring Boot · MyBatis · JPA · MySQL |
-| [Medics](https://github.com/westco2/Medics) | 대학 학사정보시스템의 보건 서비스: 진료 · 의약품 / 질병코드 · 대여 | 조장 · 진료 프로세스 · 의약품 관리 · UX/UI · 통합 | Spring Boot · MyBatis · JPA · MySQL |
-| [APPLE](https://github.com/westco2/APPLE) · [Aphone](https://github.com/westco2/Aphone) | 애플 UI를 클론한 아이폰 중고 거래 사이트 (입찰 · 시세) | 조장 · 메인 / 상품 상세 / 입찰 / 결제 | HTML · CSS · JS → Spring Boot |
+### 🔭 Now building
+
+<a href="https://github.com/westco2/ott-curator">
+  <img src="assets/ott-curator-card.svg" width="495" alt="ott-curator · 오늘 뭐 볼까?"/>
+</a>
+
+<sub>Spring Batch 새벽 파이프라인 · 로컬 LLM 리뷰 분석 · 임베딩 추천 · 계절 큐레이션</sub>
+
+<br/><br/>
+
+### 🌱 Activity
+
+<img src="https://streak-stats.demolab.com?user=westco2&theme=tokyonight&hide_border=true&background=0f1117&ring=e5484d&fire=e5484d&currStreakLabel=e5484d&currStreakNum=ffffff&sideNums=e6edf3&sideLabels=c9ccd6&dates=8b90a0&stroke=2a2d38&date_format=Y.n.j" width="49%" alt="streak"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/westco2/westco2/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/westco2/westco2/output/snake.svg"/>
+  <img src="https://raw.githubusercontent.com/westco2/westco2/output/snake-dark.svg" alt="contribution snake"/>
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:e5484d,45:2a1a22,100:0f1117&section=footer" width="100%" alt=""/>
